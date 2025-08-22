@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+  <main class="wrap">
+    <div class="calculator">
+      <input id="screen" class="screen" type="text" value="0" readonly />
+      <div class="keys">
+        <!-- Fila 1 -->
+        <button data-action="clear">C</button>
+        <button data-action="delete">⌫</button>
+        <button data-action="percent">%</button>
+        <button data-operator="÷">÷</button>
+        <!-- Fila 2 -->
+        <button data-digit="7">7</button>
+        <button data-digit="8">8</button>
+        <button data-digit="9">9</button>
+        <button data-operator="×">×</button>
+        <!-- Fila 3 -->
+        <button data-digit="4">4</button>
+        <button data-digit="5">5</button>
+        <button data-digit="6">6</button>
+        <button data-operator="-">-</button>
+        <!-- Fila 4 -->
+        <button data-digit="1">1</button>
+        <button data-digit="2">2</button>
+        <button data-digit="3">3</button>
+        <button data-operator="+">+</button>
+        <!-- Fila 5 -->
+        <button data-action="sqrt">√</button>
+        <button data-digit="0">0</button>
+        <button data-action="decimal">.</button>
+        <button data-action="equals">=</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
